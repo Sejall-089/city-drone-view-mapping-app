@@ -1,0 +1,19 @@
+{
+  "name": "drone-map",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Photorealistic 3D 'drone view' city map: search, directions, flyovers, 2D/3D.",
+  "scripts": {
+    "postinstall": "node scripts/copy-cesium.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "cesium": "^1.148.1"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}
